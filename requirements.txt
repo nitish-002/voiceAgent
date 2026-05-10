@@ -1,0 +1,8 @@
+groq
+sounddevice
+scipy
+pyttsx3
+python-dotenv
+numpy
+streamlit
+pywin32
